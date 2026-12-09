@@ -1,0 +1,6 @@
+{
+  "name": "Apex Highway Racer",
+  "description": "A smooth 60 FPS arcade highway car racing and obstacle dodge game with keyboard and touch controls, synthesized Web Audio effects, and persistent high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
